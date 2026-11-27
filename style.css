@@ -1,0 +1,10 @@
+.product-card {
+    transition: transform .2s ease, box-shadow .2s ease;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.15) !important;
+}
